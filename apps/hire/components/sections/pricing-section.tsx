@@ -17,13 +17,13 @@ export function PricingSection({ home = false }: { home?: boolean }) {
           <p className="section-kicker">Simple pricing</p>
           {home ? <h2 id="pricing-title">Ways to work together.<br /><em>Scope comes first.</em></h2> : <h1 id="pricing-title">Ways to work together.<br /><em>Scope comes first.</em></h1>}
         </div>
-        <p>Three ways to ship. Project work is scoped and quoted; the monthly retainer has a fixed rate.</p>
+        <p>Three ways to ship. Project work is scoped and quoted; monthly retainers are agreed around your needs.</p>
       </div>
       <div className="site-shell pricing-grid">
         {engagements.map((engagement) => (
           <article className={engagement.featured ? "pricing-card pricing-card--featured" : "pricing-card"} key={engagement.slug} data-reveal>
             {home ? <h3>{engagement.name}</h3> : <h2>{engagement.name}</h2>}
-            <p className="price">{formatPrice(engagement.startingPriceUsd)}{engagement.slug === "retainer" ? "" : "+"}<small>{"priceSuffix" in engagement ? engagement.priceSuffix : ""}</small></p>
+            <p className={engagement.slug === "retainer" ? "price price--discussion" : "price"}>{engagement.slug === "retainer" ? engagement.priceLabel : `${formatPrice(engagement.startingPriceUsd)}+`}</p>
             <p className="pricing-promise">{engagement.promise}</p>
             <p className="pricing-audience">{engagement.audience}</p>
             <ul className="pricing-scope-list">

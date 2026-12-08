@@ -51,17 +51,25 @@ export const serviceSchema = z.object({
   provisional: z.boolean(),
 });
 
-export const engagementSchema = z.object({
-  slug: z.enum(["page", "build", "retainer"]),
+const engagementBaseSchema = z.object({
   name: z.string().min(1),
-  startingPriceUsd: z.number().int().positive(),
-  priceSuffix: z.string().min(1).optional(),
   promise: z.string().min(1),
   audience: z.string().min(1),
   included: z.array(z.string().min(1)).min(2),
   cta: z.string().min(1),
   featured: z.boolean(),
 });
+
+export const engagementSchema = z.discriminatedUnion("slug", [
+  engagementBaseSchema.extend({
+    slug: z.enum(["page", "build"]),
+    startingPriceUsd: z.number().int().positive(),
+  }),
+  engagementBaseSchema.extend({
+    slug: z.literal("retainer"),
+    priceLabel: z.string().min(1),
+  }),
+]);
 
 export const comparisonRowSchema = z.object({
   topic: z.string().min(1),

@@ -36,8 +36,8 @@ describe("published content", () => {
     expect(site.hero.provisional).toBe(false);
     expect(services.find((service) => service.slug === "mvp-development")?.provisional).toBe(false);
     expect(services.filter((service) => service.slug !== "mvp-development").every((service) => service.provisional)).toBe(true);
-    expect(engagements.map((engagement) => [engagement.name, engagement.startingPriceUsd])).toEqual([
-      ["Ship a Page", 500], ["Build a Product", 2000], ["Monthly Retainer", 1500],
+    expect(engagements.map((engagement) => [engagement.name, engagement.slug === "retainer" ? engagement.priceLabel : engagement.startingPriceUsd])).toEqual([
+      ["Ship a Page", 500], ["Build a Product", 2000], ["Monthly Retainer", "Let’s discuss"],
     ]);
     expect(availability.activeProjects).toBe(1);
   });

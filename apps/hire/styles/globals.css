@@ -4146,6 +4146,7 @@ main > div.motion-visible > h2,
   .pricing-card:nth-child(3) { padding: 1.25rem; }
   .pricing-card :is(h2, h3) { font-size: 1.45rem; }
   .pricing-card .price { margin-bottom: 0.85rem; font-size: 2.5rem; }
+  .pricing-card .price--discussion { font-size: 1.5rem; min-height: 2.5rem; align-items: center; }
   .pricing-promise { margin-bottom: 0.6rem; }
   .pricing-card .pricing-scope-list { gap: 0.36rem; padding-top: 0.8rem; }
   .pricing-card .pricing-scope-list li { font-size: 0.78rem; }

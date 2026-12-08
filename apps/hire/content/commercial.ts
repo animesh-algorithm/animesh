@@ -50,8 +50,7 @@ export const engagements = [
   validateContent(engagementSchema, {
     slug: "retainer",
     name: "Monthly Retainer",
-    startingPriceUsd: 1500,
-    priceSuffix: "/mo",
+    priceLabel: "Let’s discuss",
     promise: "Keep your product moving.",
     audience: "For founders who need an owner for ongoing product work.",
     included: [
@@ -116,7 +115,7 @@ export const faqs = [
   validateContent(faqSchema, {
     question: "Are these fixed prices?",
     answer:
-      "Ship a Page starts at $500 and Build a Product starts at $2,000 USD. I quote project work after reviewing scope. The Monthly Retainer is $1,500 USD per month.",
+      "Ship a Page starts at $500 and Build a Product starts at $2,000 USD. I quote project work after reviewing scope. Monthly retainer pricing is agreed after discussing your needs.",
   }),
   validateContent(faqSchema, {
     question: "What kinds of problems are a strong fit?",
