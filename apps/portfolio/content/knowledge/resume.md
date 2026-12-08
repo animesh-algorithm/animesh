@@ -8,7 +8,7 @@ Animesh is a product and AI engineer with more than five years of progression at
 
 ## Experience
 
-- Chief of Staff at Gradly, May 2025 to present. Leads company strategy, partnerships, legal and administrative work while retaining product and engineering direction. Manages a ten-person cross-functional team.
+- Chief of Staff at Gradly, May 2025 to present. Leads company strategy, partnerships, legal and administrative work while retaining product and engineering direction. Manages a ten-person cross-functional team. Built an internal Rebrandly alternative for managing branded short links on a custom Gradly domain, saving the company approximately $400 per month.
 - Technical Lead at Gradly, February 2023 to May 2025. Grew engineering from a solo function to a six-person team, built internal operations and customer-facing products, and led AI, claims, payment, carrier-integration, and mobile-app work.
 - Founding Engineer at Gradly, July 2021 to February 2023. Joined as the sole engineer, built the core backend and early insurance integrations, shipped an early AI question-answering prototype, and automated manual operations.
 

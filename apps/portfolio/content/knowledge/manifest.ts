@@ -41,6 +41,6 @@ export const knowledgeManifest: readonly KnowledgeSource[] = [
     file: "resume.md",
     sourcePdf: "public/resume.pdf",
     sourcePdfSha256:
-      "2a0d5b355208a1065e4fe5a4ca95d98d67b3a783d6e30609854574f9011c48ce",
+      "766ee2ed79ef493b43c95d89206ee3bf7e69193bd0d10efedfa52a2ac84e73cc",
   },
 ];
