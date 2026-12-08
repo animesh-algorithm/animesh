@@ -14,8 +14,8 @@ Animesh is a product and AI engineer with more than five years of progression at
 
 ## Publicly approved outcomes
 
-- Helped grow annual premium volume from $1.2 million to $2.5 million across four sales cycles and net revenue margin from approximately 12 percent to 35 percent.
-- Signed four student-association partnerships and expanded Gradly into approximately 15 to 20 additional universities.
+- Helped grow annual premium volume from $1.2 million to $2.5 million across four sales cycles.
+- Expanded Gradly into approximately 15 to 20 additional universities.
 - Conducted more than 30 interviews and hired eight team members.
 - Built EDI infrastructure for two insurance partners and integrated five insurance carrier partners.
 - Gradly's platform is described as serving more than 10,000 members across more than 25 U.S. universities.

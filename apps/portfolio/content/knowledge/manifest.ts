@@ -36,11 +36,11 @@ export const knowledgeManifest: readonly KnowledgeSource[] = [
     title: "Public résumé",
     category: "resume",
     sourceUrl: "/resume.pdf",
-    updatedAt: "2026-09-27",
+    updatedAt: "2026-12-08",
     visibility: "public",
     file: "resume.md",
     sourcePdf: "public/resume.pdf",
     sourcePdfSha256:
-      "5d8cd6a0ac77f86c7674c477d77efa0da3b5d42dcfdd51661411fc455ca92444",
+      "33e47571e2a58bf9f0f6900b4032a938fd54e84eab463f690b426e0c42d450bd",
   },
 ];
