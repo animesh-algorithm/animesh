@@ -4221,3 +4221,12 @@ body.dialog-open {
   .profile-hero { padding-block: 4.5rem; }
   .profile-portrait { min-height: 0; }
 }
+
+/* Keep the identity and role distinct within the homepage hero. */
+.hero h1 .hero-role {
+  display: block;
+  margin-top: 0.4em;
+  font-size: 0.58em;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}

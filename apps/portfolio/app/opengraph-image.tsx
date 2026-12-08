@@ -8,7 +8,7 @@ const grainData = readFile(join(process.cwd(), "assets/textures/noise-grain.png"
 const fontData = Promise.all([400, 700].map((weight) =>
   readFile(join(process.cwd(), "assets/fonts/manrope-" + weight + ".woff"))
 ));
-export const alt = "Animesh Sharma — I figure things out. Then I build them.";
+export const alt = "Animesh Sharma — Engineer with Product Sense";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default async function Image() {
@@ -28,7 +28,8 @@ export default async function Image() {
           Animesh
           <span style={{ display: "flex", width: 17, height: 17, marginLeft: 12, marginTop: -18, borderRadius: "50%", background: "#ffb000", border: "1px solid #fffdf8", boxShadow: "0 0 0 1px #20201f, 0 0 12px #ffb000, 0 0 28px rgba(255,176,0,0.6), inset 0 0 0 1px rgba(255,255,255,0.7)" }} />
         </div>
-        <div style={{ display: "flex", flexDirection: "column", marginTop: 72, fontSize: 84, fontWeight: 700, letterSpacing: -5, lineHeight: 1.04 }}><span>I figure</span><span>things out.</span><span style={{ color: "#332c61", fontSize: 62, letterSpacing: -3, marginTop: 14 }}>Then I build them.</span></div>
+        <div style={{ display: "flex", flexDirection: "column", marginTop: 72, fontSize: 76, fontWeight: 700, letterSpacing: -4, lineHeight: 1.08 }}><span>Animesh Sharma</span><span style={{ color: "#332c61", fontSize: 44, letterSpacing: -2, marginTop: 24 }}>Engineer with Product Sense</span></div>
+        <div style={{ display: "flex", marginTop: 28, maxWidth: 600, fontSize: 25, lineHeight: 1.4 }}>I have a thing for good products and fewer manual steps.</div>
         <div style={{ display: "flex", marginTop: "auto", fontSize: 22, color: "#55524d" }}>Engineering · Product · AI & automation</div>
         <div style={{ display: "flex", marginTop: 16, fontSize: 20 }}>www.animesh.cc</div>
       </div>

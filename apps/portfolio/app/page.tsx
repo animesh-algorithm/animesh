@@ -32,7 +32,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: "Animesh Sharma", title: "Animesh Sharma — Engineering, AI & automation", description: "Animesh Sharma is a product engineer building AI products, full-stack software, and automation. Explore selected projects and the thinking behind them.", url: "/" },
-  twitter: { card: "summary_large_image", title: "Animesh Sharma — Engineering, AI & automation", description: "Animesh Sharma is a product engineer building AI products, full-stack software, and automation. Explore selected projects and the thinking behind them.", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Animesh Sharma — I figure things out. Then I build them." }] },
+  twitter: { card: "summary_large_image", title: "Animesh Sharma — Engineering, AI & automation", description: "Animesh Sharma is a product engineer building AI products, full-stack software, and automation. Explore selected projects and the thinking behind them.", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Animesh Sharma — Engineer with Product Sense" }] },
 };
 
 function randomOption<const Options extends readonly string[]>(
@@ -96,20 +96,13 @@ export default async function Home() {
           OPEN TO GOOD IDEAS & GOOD CONVERSATIONS
         </div>
         <h1 id="hero-title">
-          <span className="hero-line">I figure things out.</span> <br />
-          <span className="hero-line">
-            Then I <br className="hero-mobile-break" />
-            <em>build</em> them.
-          </span>
+          <span className="hero-line">Animesh Sharma</span>
+          <span className="hero-line hero-role">Engineer with <em>Product Sense</em></span>
         </h1>
         <div className="hero-bottom">
           <div className="hero-intro">
             <p>
-              Engineer, product person, automation obsessive, and professional{" "}
-              <strong className="hero-quote">
-                “give it to Animesh, he’ll figure it out”
-              </strong>{" "}
-              person.
+              I have a thing for good products and fewer manual steps.
             </p>
             <AskAnimeshLink className="hero-ask-link ask-cta-button">
               <ChatBubble /> Ask me anything
