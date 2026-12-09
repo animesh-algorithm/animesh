@@ -35,7 +35,6 @@ export const projects = [
       "Insurance plan discovery, a member dashboard, and an internal platform for enrollment, sales, policy administration, and payments; integrated 5 carrier partners.",
     constraint:
       "Customer-facing journeys and internal operations had to stay aligned across carriers and payment providers.",
-    outcome: "10K+ members across 25+ U.S. universities.",
     areas: ["Product", "Engineering", "UX", "Partner Integrations"],
     accent: "lilac",
     links: [{ label: "Explore Gradly", href: "https://insurance.gradly.us/" }],

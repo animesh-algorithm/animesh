@@ -76,6 +76,6 @@ A few scripts turned into the foundation.
 
 Joined as the only engineer and went from automating manual work to building the backend, internal systems, insurance integrations, and an early AI prototype.
 
-That foundation grew into a platform serving 10,000+ members across 25+ U.S. universities.
+That foundation grew into Gradly’s member platform.
 
 I was building the machinery it ran on.

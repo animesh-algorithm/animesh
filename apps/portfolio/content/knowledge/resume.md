@@ -17,7 +17,6 @@ Animesh is a product and AI engineer with more than five years of progression at
 - Led sales cycles and supported expansion into additional universities.
 - Conducted more than 30 interviews and hired eight team members.
 - Built EDI infrastructure for two insurance partners and integrated five insurance carrier partners.
-- Gradly's platform is described as serving more than 10,000 members across more than 25 U.S. universities.
 - Shipped a production AI Insurance Concierge with human-reviewed reply drafts across email, WhatsApp, SMS, and live chat, plus automated support tagging.
 - Built a claims platform with intake, AI-assisted document extraction, eligibility and repricing workflows, ACH payments, and member updates. The résumé reports processing time falling from about two weeks to seconds and manual operations falling to one operator.
 

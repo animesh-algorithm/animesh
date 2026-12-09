@@ -165,11 +165,11 @@ status, service fit, manually maintained availability, and booking fallback.
   captured from live surfaces and exclude account records. The operations image
   is an illustrative concept inspired by the internal dashboard; its positive
   figures and charts are fictional and are not Gradly results.
-- Verified in `apps/portfolio/public/resume.pdf`: Gradly's platform serves
-  10K+ members across 25+ U.S. universities. Animesh integrated 5 insurance
-  carrier partners.
+- Animesh integrated 5 insurance carrier partners.
 - Revenue, premium-volume, margin, and conversion-growth figures are excluded
-  from public copy at the user’s request (2026-12-09).
+  from public copy at the user’s request (2026-12-09). Member and university
+  counts are also excluded from website copy. The downloadable résumé remains
+  unchanged, per the user’s instruction.
 
 ### AI Insurance Concierge
 

@@ -23,7 +23,7 @@ describe("published content", () => {
     expect(projects.find((project) => project.slug === "gradly-links")?.built).toContain("link.gradly.us");
     expect(projects.find((project) => project.slug === "visafile")?.links).toHaveLength(2);
     const gradly = projects.find((project) => project.slug === "gradly-health");
-    expect(gradly?.outcome).toBe("10K+ members across 25+ U.S. universities.");
+    expect(gradly?.outcome).toBeUndefined();
     expect(gradly?.built).toContain("5 carrier partners");
   });
 

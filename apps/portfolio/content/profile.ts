@@ -236,7 +236,7 @@ export const experience: readonly ProfileExperience[] = [
     headline: "A few scripts turned into the foundation.",
     paragraphs: [
       "Joined as the only engineer and went from automating manual work to building the backend, internal systems, insurance integrations, and an early AI prototype.",
-      "That foundation grew into a platform serving 10,000+ members across 25+ U.S. universities.",
+      "That foundation grew into Gradly’s member platform.",
     ],
     emphasis: [],
     closing: "I was building the machinery it ran on.",
