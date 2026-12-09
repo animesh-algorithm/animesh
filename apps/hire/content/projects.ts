@@ -35,11 +35,7 @@ export const projects = [
       "Insurance plan discovery, a member dashboard, and an internal platform for enrollment, sales, policy administration, and payments; integrated 5 carrier partners.",
     constraint:
       "Customer-facing journeys and internal operations had to stay aligned across carriers and payment providers.",
-    outcome: [
-      "10K+ members across 25+ U.S. universities.",
-      "Premium volume grew from $1.2M to $2.5M.",
-      "Net revenue margin grew from ~12% to ~35%.",
-    ],
+    outcome: "10K+ members across 25+ U.S. universities.",
     areas: ["Product", "Engineering", "UX", "Partner Integrations"],
     accent: "lilac",
     links: [{ label: "Explore Gradly", href: "https://insurance.gradly.us/" }],
@@ -92,7 +88,6 @@ export const projects = [
     outcome: [
       "Resolved 90% of common questions without human support.",
       "Reduced average response time from hours to minutes.",
-      "Increased conversion by ~20%",
     ],
     accent: "lilac",
     links: [

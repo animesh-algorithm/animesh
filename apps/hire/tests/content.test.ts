@@ -23,11 +23,7 @@ describe("published content", () => {
     expect(projects.find((project) => project.slug === "gradly-links")?.built).toContain("link.gradly.us");
     expect(projects.find((project) => project.slug === "visafile")?.links).toHaveLength(2);
     const gradly = projects.find((project) => project.slug === "gradly-health");
-    expect(gradly?.outcome).toEqual([
-      "10K+ members served across 25+ U.S. universities.",
-      "Across four sales cycles, annual premium volume grew from $1.2M to $2.4M.",
-      "Across four sales cycles, net revenue margin grew from ~12% to ~35%.",
-    ]);
+    expect(gradly?.outcome).toBe("10K+ members across 25+ U.S. universities.");
     expect(gradly?.built).toContain("5 carrier partners");
   });
 

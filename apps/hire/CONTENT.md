@@ -167,10 +167,9 @@ status, service fit, manually maintained availability, and booking fallback.
   figures and charts are fictional and are not Gradly results.
 - Verified in `apps/portfolio/public/resume.pdf`: Gradly's platform serves
   10K+ members across 25+ U.S. universities. Animesh integrated 5 insurance
-  carrier partners. Across four sales cycles, annual premium volume grew from
-  $1.2M to $2.4M and net revenue margin from approximately 12% to 35%.
-- The premium and margin figures describe company outcomes during his tenure;
-  they are not attributed solely to the pictured software.
+  carrier partners.
+- Revenue, premium-volume, margin, and conversion-growth figures are excluded
+  from public copy at the user’s request (2026-12-09).
 
 ### AI Insurance Concierge
 
